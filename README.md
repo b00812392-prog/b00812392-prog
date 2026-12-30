@@ -18,6 +18,10 @@ I study how AI assistants present products, which sources they cite, and how ana
 
 An independent Python and pandas project on generative engine optimization (GEO). In a six-answer synthetic example, two brands appear equally often, yet one gets twice as many links to its own site. The analyzer shows how to count both signals and check the arithmetic.
 
+### [Luxury in the Age of Shopping Agents](https://github.com/b00812392-prog/luxury-agentic-commerce)
+
+What should an AI shopping assistant promise when a client wants both engraving and the option to exchange a gift? This independent strategy case explores when to involve a boutique adviser and proposes eight scenarios for testing the service.
+
 ## Research interests
 
 I work across Mandarin, English, and French. How stable are LLM evaluations when shoppers ask equivalent questions in different languages? Can two articles serve the same search intent in complementary ways?
